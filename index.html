@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Droidka</title>
+<meta name="description" content="Droidka makes small mobile games. Home of Town Trip!, a Banjul taxi game.">
+<style>
+:root { --bg:#f7f8f6; --fg:#1d2420; --muted:#55615a; --accent:#1b7a3a; --card:#ffffff; --line:#dde3de; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0f1512; --fg:#e8eee9; --muted:#a3b0a8; --accent:#5fd08c; --card:#17201b; --line:#2a352f; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width:720px; margin:0 auto; padding:32px 16px 64px; }
+h1 { font-size:1.9rem; margin:0 0 4px; }
+.lead { color:var(--muted); margin:0 0 24px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; display:flex; gap:18px; align-items:flex-start; }
+.card img { width:88px; height:88px; border-radius:20px; flex:none; }
+.card h2 { margin:0 0 4px; font-size:1.25rem; }
+.card p { margin:0 0 10px; }
+.links { display:flex; flex-wrap:wrap; gap:8px 16px; }
+a { color:var(--accent); }
+footer { color:var(--muted); font-size:.9rem; margin-top:24px; text-align:center; }
+@media (max-width:420px) { .card { flex-direction:column; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Droidka</h1>
+<p class="lead">Small mobile games.</p>
+<div class="card">
+<img src="town-trip-icon.png" alt="Town Trip! icon">
+<div>
+<h2>Town Trip!</h2>
+<p>Drive a Banjul taxi through 50 shifts: dodge goats, potholes and police, pick up passengers and get them there on time.</p>
+<div class="links">
+<a href="https://play.google.com/store/apps/details?id=com.droidka.towntrip">Get it on Google Play</a>
+<a href="https://droidka.github.io/town-trip-privacy/">Privacy policy</a>
+</div>
+</div>
+</div>
+<footer>Contact: <a href="mailto:shaken-caret.0p@icloud.com">shaken-caret.0p@icloud.com</a></footer>
+</main>
+</body>
+</html>
